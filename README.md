@@ -127,4 +127,4 @@ docs/                        接口、契约、证据和引用说明
 
 ## 许可证
 
-[MIT](LICENSE)
+自研代码采用 [MIT](LICENSE)。第三方依赖和待核实的模型资产范围见 [THIRD_PARTY.md](THIRD_PARTY.md)。

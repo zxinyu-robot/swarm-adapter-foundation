@@ -12,4 +12,6 @@
 
 `gateway/` 的可选依赖（Qwen2.5-VL、torch、transformers、ROS 2、Gazebo、Foxglove 等）见 `gateway/requirements-qwen-vl.txt` 与 `gateway/README.md`，均不属于 C++ 核心和 Python 联邦适配的依赖。
 
-本仓库不包含第三方源码拷贝。
+第三方依赖及资产不因本仓库的 MIT 许可证而改变其各自的许可。
+
+`gateway/gazebo/models/go2_description/` 的 `package.xml` 声明为 BSD，但未指定版本或版权持有人；模型及资产的来源和许可尚需核实，该目录不应视为已由根目录 MIT 许可证授权。
